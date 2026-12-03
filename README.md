@@ -2,6 +2,10 @@
 
 # Laravel Rust Mixpanel API
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-mixpanel-api?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-mixpanel-api/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-mixpanel-api/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-mixpanel-api/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-mixpanel-api?style=flat-square)](LICENSE.md)
+
 Mixpanel API client for [Laravel for Rust](https://laravel.com/rust). It covers:
 
 - ingestion: track events and set user profiles;
