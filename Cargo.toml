@@ -1,6 +1,6 @@
 [package]
 name = "laravel-rust-mixpanel-api"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
 description = "Mixpanel API client for Laravel for Rust: track events, profiles, insights, funnels, retention, raw export"
@@ -9,7 +9,7 @@ repository = "https://github.com/jeffersongoncalves/laravel-rust-mixpanel-api"
 keywords = ["laravel", "mixpanel", "analytics", "events", "api-client"]
 
 [dependencies]
-laravel-rust = { version = "0.1.4", default-features = false }
+laravel-rust = { version = "0.2.0", default-features = false }
 serde_json = "1.0.154"
 
 [dev-dependencies]
