@@ -22,7 +22,7 @@ Rust port of [jeffersongoncalves/laravel-mixpanel-api](https://github.com/jeffer
 
 ```toml
 [dependencies]
-laravel-rust-mixpanel-api = "0.2"
+jeffersongoncalves-laravel-rust-mixpanel-api = "0.2"
 ```
 
 ```rust

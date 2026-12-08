@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-mixpanel-api"
+name = "jeffersongoncalves-laravel-rust-mixpanel-api"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Mixpanel API client for Laravel for Rust: track events, profiles,
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-mixpanel-api"
 keywords = ["laravel", "mixpanel", "analytics", "events", "api-client"]
+
+[lib]
+name = "laravel_rust_mixpanel_api"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
