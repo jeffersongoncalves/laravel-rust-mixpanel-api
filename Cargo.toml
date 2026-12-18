@@ -12,7 +12,7 @@ keywords = ["laravel", "mixpanel", "analytics", "events", "api-client"]
 name = "laravel_rust_mixpanel_api"
 
 [dependencies]
-laravel-rust = { version = "0.2.0", default-features = false }
+laravel-rust = { version = "0.3.0", default-features = false }
 serde_json = "1.0.154"
 
 [dev-dependencies]
